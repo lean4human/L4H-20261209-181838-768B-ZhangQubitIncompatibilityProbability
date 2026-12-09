@@ -9,5 +9,36 @@
   "harness_revision": "7c4d354f939d2feac97eac7fb0ee0a1ef09fe091",
   "repository": "lean4human/L4H-20261209-181838-768B-ZhangQubitIncompatibilityProbability",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Draw the Bloch parameters $(a_0,\\mathbf a)$ and $(b_0,\\mathbf b)$ of two binary qubit POVMs independently and uniformly from\n$$\nV=\\{(x_0,\\mathbf x)\\in\\mathbb R\\times\\mathbb R^3:\\ |x_0|+\\|\\mathbf x\\|\\le 1\\}.\n$$\nUse the Yu compatibility criterion in Eq. (4) with the squared-radicand expression for $h$ in Appendix C,\n$$\nh(x_0,\\mathbf x)=\\frac{\\sqrt{(1+x_0)^2-\\|\\mathbf x\\|^2}+\\sqrt{(1-x_0)^2-\\|\\mathbf x\\|^2}}{2}.\n$$\nWrite $h_A=h(a_0,\\mathbf a)$ and $h_B=h(b_0,\\mathbf b)$. The incompatible set $\\Theta_{2,2}^{\\mathrm{NJM}}$ consists of pairs in $V\\times V$ for which\n$$\n(\\langle\\mathbf a,\\mathbf b\\rangle-a_0b_0)^2\n<\n(1-h_A^2-h_B^2)\\left(1-\\frac{a_0^2}{h_A^2}-\\frac{b_0^2}{h_B^2}\\right).\n$$\nThe conjecture is that, for Lebesgue volume $\\operatorname{vol}$ in the corresponding product spaces,\n$$\n\\Pr[\\Theta_{2,2}^{\\mathrm{NJM}}]\n=\\frac{\\operatorname{vol}(\\Theta_{2,2}^{\\mathrm{NJM}})}{\\operatorname{vol}(V)^2}\n=\\frac14.\n$$",
+          "title": "Zhang–Xiang–Li-Jost–Fei conjecture on the incompatibility probability of random qubit measurements",
+          "value": "This tests a proposed exact geometric probability for random binary qubit POVMs with variable bias. The sampling law is the product of normalized volumes on the full Bloch-parameter body."
+        },
+        "zh": {
+          "statement": "从布洛赫参数域\n$$\nV=\\{(x_0,\\mathbf x)\\in\\mathbb R\\times\\mathbb R^3:\\ |x_0|+\\|\\mathbf x\\|\\le 1\\}\n$$\n独立均匀抽取 $(a_0,\\mathbf a)$ 与 $(b_0,\\mathbf b)$，分别作为两个二结果量子比特 POVM 的参数。采用式 (4) 的 Yu 相容性判据，其中 $h$ 使用附录 C 给出的平方根公式\n$$\nh(x_0,\\mathbf x)=\\frac{\\sqrt{(1+x_0)^2-\\|\\mathbf x\\|^2}+\\sqrt{(1-x_0)^2-\\|\\mathbf x\\|^2}}{2}.\n$$\n记 $h_A=h(a_0,\\mathbf a)$ 与 $h_B=h(b_0,\\mathbf b)$。不相容集合 $\\Theta_{2,2}^{\\mathrm{NJM}}$ 由 $V\\times V$ 中满足下式的测量对组成\n$$\n(\\langle\\mathbf a,\\mathbf b\\rangle-a_0b_0)^2\n<\n(1-h_A^2-h_B^2)\\left(1-\\frac{a_0^2}{h_A^2}-\\frac{b_0^2}{h_B^2}\\right).\n$$\n记 $\\operatorname{vol}$ 为相应空间上的勒贝格体积。猜想断言\n$$\n\\Pr[\\Theta_{2,2}^{\\mathrm{NJM}}]\n=\\frac{\\operatorname{vol}(\\Theta_{2,2}^{\\mathrm{NJM}})}{\\operatorname{vol}(V)^2}\n=\\frac14.\n$$",
+          "title": "Zhang、Xiang、Li-Jost 与 Fei 的随机量子比特测量不相容概率猜想",
+          "value": "这条猜想检验偏置可变的随机二结果量子比特 POVM 是否具有所提议的精确几何不相容概率。抽样分布来自整个布洛赫参数域上的归一化体积。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Lin Zhang",
+          "Hua Xiang",
+          "Xianqing Li-Jost",
+          "Shao-Ming Fei"
+        ],
+        "locator": "arXiv:1912.12321v1, Section III.C, PDF p. 5, the conjecture in Eq. (8).",
+        "path": "README.md",
+        "prior_credit": "Zhang, Xiang, Li-Jost and Fei proposed Eq. (8) on the basis of a numerical volume estimate. The compatibility criterion in Eq. (4) is attributed to Yu, Liu, Li and Oh (reference [30]). The fixed TrureTuring declaration D5.S3.Quantum.Measurement.QubitIncompatibilityProbability.result proves the negation of the full conjecture.",
+        "revision": "72b7bf947ef2f0af6ecf8d1c2e8b418d5542af55",
+        "sha256": "820349425a1f59746176df66e2fa12fa45010fe0ef3309be12f720ff3c3013fd"
+      },
+      "state": "preparing",
+      "target_digest": "74ffb51b1db3670fc7a021b515e1c6d2d0f671ff85aba6214bfc8467a21c5dcd"
+    }
+  }
 }
