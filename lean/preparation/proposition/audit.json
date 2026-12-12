@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The weak inequality includes the whole boundary, including unit-norm unbiased vectors and the deterministic measurements at the extreme biases.",
+      "clause": "bloch-parameter-body",
+      "conclusion": "The type and membership predicate define precisely the four-dimensional body of admissible parameters for one of the two draws.",
+      "definitions": "The absolute value of the first coordinate and the Euclidean norm of the second coordinate reproduce the constraints on the two Bloch representations.",
+      "dependencies": "The representation and its domain come from equations two and three on page two and the explicit body in Section Three, subsection C.",
+      "hypotheses": "The positive effects of each binary qubit measurement impose the closed upper bound of one on the sum of the absolute bias and the vector norm.",
+      "nonvacuity": "The origin lies in the interior, and the body has positive and finite four-dimensional Lebesgue volume.",
+      "quantifiers": "Each of the two draws ranges over the same entire body, with one real bias and all three real vector coordinates varying.",
+      "scope_and_credit": "Zhang, Xiang, Li-Jost, and Fei use this body for the ensemble of general binary qubit measurements in their one-quarter conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The radicands can vanish on the body boundary. The function itself vanishes only at zero bias and unit vector norm.",
+      "clause": "squared-yu-function",
+      "conclusion": "The expression in Lean has both squares on the scalar bias terms, both norm squares, and the divisor two from Appendix C.",
+      "definitions": "The function is half the sum of two square roots. Their radicands subtract the squared vector norm from the squares of one plus and one minus the bias.",
+      "dependencies": "Appendix C supplies the squared scalar terms missing from the displayed definition accompanying equation four in the main text.",
+      "hypotheses": "On the closed parameter body, each of one plus and one minus the bias is at least the nonnegative Euclidean vector norm.",
+      "nonvacuity": "At the interior point with zero bias and zero vector the function takes value one, so the denominator used in the criterion is positive there.",
+      "quantifiers": "The same real function is applied separately to the parameters of each measurement in the pair.",
+      "scope_and_credit": "The compatibility function belongs to the Yu, Liu, Li, and Oh criterion cited by Zhang and coauthors. The frozen formula follows their Appendix C.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Where the fractions are defined, equality is assigned to the compatible side. The source manuscript supplies the zero-denominator convention separately.",
+      "clause": "strict-incompatibility-event",
+      "conclusion": "The squared inner-product expression is strictly less than the product of the two factors, which is exactly the violation of the weak inequality for compatibility.",
+      "definitions": "Lean uses the Euclidean inner product minus the product of the two scalar biases, squared, and the same two factors involving the squared compatibility-function values.",
+      "dependencies": "The direction follows the necessary and sufficient test in equation four, with the strict violation stated in Section Three, subsection C and displayed in Appendix C.",
+      "hypotheses": "Each membership in the parameter body is required before the pair belongs to the strict-violation set.",
+      "nonvacuity": "Two zero-bias orthogonal Bloch vectors of length nine tenths are admissible interior points and satisfy the strict inequality. The pair of zero vectors fails it.",
+      "quantifiers": "The event tests each ordered pair with both parameter points in the full body of admissible binary qubit measurements.",
+      "scope_and_credit": "The criterion is credited to Yu, Liu, Li, and Oh. The incompatible event is the one integrated for the full-body conjecture of Zhang and coauthors.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero compatibility denominator requires an unbiased unit vector. Fixing either bias at zero places the exceptional pairs in a product Lebesgue null set.",
+      "clause": "euclidean-measure-and-boundary",
+      "conclusion": "The membership predicates and real divisions retain the declared convention on the full closed body while preserving the geometric probability.",
+      "definitions": "The Euclidean space type uses the ordinary norm and inner product, while Lean real division assigns zero to a quotient with zero denominator.",
+      "dependencies": "The appendix describes a Lebesgue integral over the parameter coordinates. Totalizing the quotients gives a measurable extension across a null boundary.",
+      "hypotheses": "The Euclidean norm and each independent normalized Lebesgue draw use the full dimensional body with the bias coordinate included.",
+      "nonvacuity": "At points with both parameters at the origin the compatibility denominators are positive. The normalizing body volume is positive because the body contains a neighborhood of the origin.",
+      "quantifiers": "The Euclidean geometry is used for both vector coordinates, and the sampling assumptions hold jointly for the two independent draws.",
+      "scope_and_credit": "The boundary convention records the treatment of the formulas in the frozen formal statement and gives the same volume as the paper’s integral.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Replacing the test on a product-volume-zero part of the closed boundary preserves the numerator. The closed body itself is retained as the normalization domain.",
+      "clause": "normalized-product-volume",
+      "conclusion": "The two conversions to real volumes and the division by the squared body volume give the probability ratio preceding equation eight.",
+      "definitions": "The numerator is the eight-dimensional Lebesgue volume of the strict event. The denominator is the square of the four-dimensional Lebesgue volume of one body.",
+      "dependencies": "The product Lebesgue measure and independence identify the volume of the pair domain with the square of the volume of one body.",
+      "hypotheses": "Both body volumes use the standard Euclidean product measure, and the two draws have the same positive finite normalizing volume.",
+      "nonvacuity": "Section Three, subsection C computes the one-body volume as two pi divided by three. The event is measurable and bounded within the product body.",
+      "quantifiers": "There is one probability for the product law of two independent draws, each normalized uniformly over the same full body.",
+      "scope_and_credit": "Zhang and coauthors define this geometric probability in Section Three and specialize it to the full qubit pair ensemble in subsection C.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The equality concerns the bulk probability, which remains well-defined under the stated measure-zero convention for zero criterion denominators.",
+      "clause": "one-quarter-conjecture",
+      "conclusion": "The final comparison is the conjectured equality with one quarter, in the affirmative form stated by the original authors.",
+      "definitions": "The proposition uses the normalized incompatibility volume and the real number one quarter.",
+      "dependencies": "The equation depends on the body, the squared-radicand criterion and the product Lebesgue volume. The source motivates the equality by numerical integration in Appendix C.",
+      "hypotheses": "The two outcome count, qubit dimension, and sampling law are encoded by the preceding definitions. The proposition introduces no further premises.",
+      "nonvacuity": "The volume ratio has a positive finite denominator and a finite numerator, so the proposed equality is a genuine numerical assertion.",
+      "quantifiers": "Equation eight asserts a single equality for the distribution specified above, with both biases integrated over the complete body.",
+      "scope_and_credit": "Lin Zhang, Hua Xiang, Xianqing Li-Jost, and Shao-Ming Fei proposed the conjecture in 2019. Trureturing subsequently supplied the fixed formal refutation.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "79ba39b728a53e83f04307dbf86ec331ab24699ee6c146a19fc8eb9ee210183a",
+  "repository": "lean4human/L4H-20261209-181838-768B-ZhangQubitIncompatibilityProbability",
+  "reviewer_operation": "site-review-fXhlcrNhxtbxvc-yzD5DNKp0t7oKxUC7TOY9bYXszKc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The original authors state their conjecture explicitly in equation eight. The review maps both variable-bias draws, the full closed body, the Appendix C square-root function, the strict incompatibility test and the product-volume normalization to the frozen source and Lean declarations. The boundary convention preserves the event volume. The original paper reports a numerical estimate for this ensemble and proves a separate result for the unbiased ensemble. The later fixed Trureturing declaration negates the full equality.",
+  "source_digest": "1496ed16f8bc3d1e77bcac04f89641231c25451ba605686294aac6eb1d4c2fa9",
+  "target_id": "proposition"
+}
