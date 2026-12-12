@@ -24,6 +24,30 @@
           "value": "这条猜想检验偏置可变的随机二结果量子比特 POVM 是否具有所提议的精确几何不相容概率。抽样分布来自整个布洛赫参数域上的归一化体积。"
         }
       },
+      "review": {
+        "boundary_cases": "Both body boundaries are retained. Where a criterion denominator vanishes, real division assigns zero to the corresponding quotient. That can only happen when one measurement has zero bias and unit vector norm, a product-volume null set.",
+        "correspondence": {
+          "conclusion": "The normalized product Lebesgue volume of the incompatibility event is conjectured to be exactly one quarter.",
+          "correspondence": "The Lean body, square-root function, event, and real volume ratio reproduce the corresponding source objects in order. The final proposition is the equality in equation eight.",
+          "definitions": "Equations two and three give the Bloch body. Equation four gives the compatibility test. Appendix C supplies both squared bias terms under the roots and uses the strict violation event.",
+          "hypotheses": "There are two independent uniform draws from the full closed four-dimensional parameter body for binary qubit measurements. The real biases vary along with the three-dimensional Euclidean vectors.",
+          "reviewer": "site-review-fXhlcrNhxtbxvc-yzD5DNKp0t7oKxUC7TOY9bYXszKc",
+          "scope": "This review covers the full varying-bias probability conjecture in the first arXiv version. The unbiased probability in Theorem Two and the fixed-bias sections have their own sampling domains.",
+          "source_statement": "Section Three, subsection C, on page five of the first arXiv version explicitly conjectures that the random qubit pair is incompatible with probability one quarter."
+        },
+        "dependencies": "The formulation uses the Bloch constraints, the compatibility inequality and Appendix C from the original paper, with standard Mathlib Euclidean geometry, real square roots and Lebesgue volume.",
+        "domains": "Each parameter lies in the product of the real bias line and three-dimensional real Euclidean space, subject to the closed Bloch constraint. The pair lives in the product of two such bodies.",
+        "evidence": {
+          "audit_sha256": "0fbf3787b20e27666771db3d46edaa05fe1bf04915d091aa5418828507db7e35",
+          "owner_pull_request": 1,
+          "proposal_sha256": "79ba39b728a53e83f04307dbf86ec331ab24699ee6c146a19fc8eb9ee210183a"
+        },
+        "nonvacuity": "The body contains a neighborhood of the origin, is bounded, and has positive finite volume. The strict event contains interior pairs of almost sharp orthogonal measurements at zero bias, while the zero-vector pair is compatible.",
+        "preparer": "site-publication-55a32cfd1d4465b324693d7de655410a250e6f16",
+        "reviewer": "site-review-fXhlcrNhxtbxvc-yzD5DNKp0t7oKxUC7TOY9bYXszKc",
+        "source_sha256": "1496ed16f8bc3d1e77bcac04f89641231c25451ba605686294aac6eb1d4c2fa9",
+        "target_digest": "74ffb51b1db3670fc7a021b515e1c6d2d0f671ff85aba6214bfc8467a21c5dcd"
+      },
       "source": {
         "authors": [
           "Lin Zhang",
@@ -37,7 +61,7 @@
         "revision": "55a32cfd1d4465b324693d7de655410a250e6f16",
         "sha256": "1496ed16f8bc3d1e77bcac04f89641231c25451ba605686294aac6eb1d4c2fa9"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "74ffb51b1db3670fc7a021b515e1c6d2d0f671ff85aba6214bfc8467a21c5dcd"
     }
   }
