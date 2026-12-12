@@ -31,11 +31,11 @@
           "Xianqing Li-Jost",
           "Shao-Ming Fei"
         ],
-        "locator": "arXiv:1912.12321v1, Section III.C, PDF p. 5, the conjecture in Eq. (8).",
+        "locator": "First arXiv version, Section Three, subsection C, PDF page five, the conjecture in equation eight.",
         "path": "README.md",
-        "prior_credit": "Zhang, Xiang, Li-Jost and Fei proposed Eq. (8) on the basis of a numerical volume estimate. The compatibility criterion in Eq. (4) is attributed to Yu, Liu, Li and Oh (reference [30]). The fixed TrureTuring declaration D5.S3.Quantum.Measurement.QubitIncompatibilityProbability.result proves the negation of the full conjecture.",
-        "revision": "72b7bf947ef2f0af6ecf8d1c2e8b418d5542af55",
-        "sha256": "820349425a1f59746176df66e2fa12fa45010fe0ef3309be12f720ff3c3013fd"
+        "prior_credit": "Zhang, Xiang, Li-Jost and Fei proposed the one-quarter conjecture from a numerical volume estimate. Yu, Liu, Li and Oh supplied the compatibility criterion. The fixed Trureturing formalization refutes the full conjecture.",
+        "revision": "55a32cfd1d4465b324693d7de655410a250e6f16",
+        "sha256": "1496ed16f8bc3d1e77bcac04f89641231c25451ba605686294aac6eb1d4c2fa9"
       },
       "state": "preparing",
       "target_digest": "74ffb51b1db3670fc7a021b515e1c6d2d0f671ff85aba6214bfc8467a21c5dcd"
